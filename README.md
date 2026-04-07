@@ -100,7 +100,7 @@ Minimum setup:
 
 # ⚙️ Command Reference
 
-All commands use the `/qm_` prefix.
+All commands use the `/qm_` prefix. The command '/qm_help' will show you what commands are available to your role.
 
 ## Member Commands
 
